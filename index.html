@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Number Guessing Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1> Number Guessing Game</h1>
+
+<h3>Select Difficulty</h3>
+
+<div class="difficulty">
+<button onclick="setDifficulty('easy')">Easy</button>
+<button onclick="setDifficulty('medium')">Medium</button>
+<button onclick="setDifficulty('hard')">Hard</button>
+</div>
+
+<div id="gameArea" style="display:none;">
+
+<p>Guess a number between <b>1 and 100</b></p>
+
+<input type="number" id="guess" placeholder="Enter your guess">
+
+<br>
+
+<button class="submit" onclick="checkGuess()">Submit Guess</button>
+
+<button class="hint" onclick="getHint()" id="hintBtn" style="display:none;">Get Hint</button>
+
+<p id="message"></p>
+
+<p id="chances"></p>
+<button onclick="restartGame()" id="restartBtn">Restart Game</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
